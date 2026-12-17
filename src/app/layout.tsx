@@ -24,6 +24,13 @@ export const metadata: Metadata = {
   description:
     "Leading super-speciality hospital and eye care centre in Malad West, Mumbai since 2002. Offering LASIK, Cataract, IVF, Gynecology, and Laparoscopy by experienced specialists Dr. Jugal Shah and team.",
   metadataBase: new URL("https://maanursinghome.in"),
+  icons: {
+    icon: [
+      { url: "/assets/img/imgi_1_maa%20logo.jpg", type: "image/jpeg" },
+    ],
+    shortcut: "/assets/img/imgi_1_maa%20logo.jpg",
+    apple: "/assets/img/imgi_1_maa%20logo.jpg",
+  },
   alternates: {
     canonical: "/",
   },
